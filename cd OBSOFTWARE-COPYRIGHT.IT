@@ -1,0 +1,15 @@
+inte_universal_cloud.html
+# Make sure you are inside the actual repo folder
+cd OBSOFTWARE-COPYRIGHT.IT
+
+# Confirm the file is there
+ls -la "inte_universal_cloud (1).html"
+
+# Rename
+git mv "inte_universal_cloud (1).html" inte_universal_cloud.html
+
+# Commit
+git commit -m "Rename INTE UNIVERSAL CLOUD dashboard to clean filename"
+
+# Push
+git push origin main
