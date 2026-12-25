@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INTE UNIVERSAL CLOUD — MindSpark × MarketBeat Unified</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        icpCyan: '#00f2fe',
+                        icpPurple: '#9d4edd',
+                        icpPink: '#ff007f',
+                        icpGold: '#ffaa00',
+                        cosmic: '#05070f'
+                    },
+                    fontFamily: {
+                        orbitron: ['Orbitron', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+            color: #e2e8f0;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .glass {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(0, 242, 254, 0.25);
+            box-shadow: 0 8px 32px rgba(0, 242, 254, 0.1);
+        }
+        .neon-glow {
+            text-shadow: 0 0 10px #00f2fe, 0 0 20px #9d4edd;
+        }
+        .infinity-logo {
+            background: linear-gradient(90deg, #00f2fe, #9d4edd, #ff007f, #ffaa00);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Header -->
+    <header class="glass sticky top-0 z-50 border-b border-cyan-500/20">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-cyan-400 via-purple-500 to-pink-500 flex items-center justify-center float">
+                    <i class="fa-solid fa-cloud text-2xl text-white"></i>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-orbitron font-black infinity-logo">INTE UNIVERSAL CLOUD</h1>
+                    <p class="text-xs text-cyan-300 tracking-widest">MINDSPARK × MARKETBEAT • UNIFIED ON ICP</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4 text-sm">
+                <span class="px-3 py-1 bg-emerald-500/20 text-emerald-300 rounded-full border border-emerald-500/40">
+                    <i class="fa-solid fa-circle text-[8px] mr-1"></i> NODE LIVE
+                </span>
+                <span class="text-slate-400 font-mono">Powered by OBSOFTWARE™</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative py-16 px-6 text-center overflow-hidden">
+        <div class="absolute inset-0 opacity-30">
+            <div class="absolute top-10 left-10 w-64 h-64 bg-cyan-500/20 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-10 right-10 w-80 h-80 bg-purple-600/20 rounded-full blur-3xl"></div>
+        </div>
+        <div class="relative z-10 max-w-4xl mx-auto">
+            <h2 class="text-5xl md:text-6xl font-orbitron font-black neon-glow mb-4">INTE UNIVERSAL CLOUD</h2>
+            <p class="text-xl text-slate-300 mb-8">Where MindSpark ideation meets MarketBeat intelligence.<br>Biometric-driven creativity. Cosmic-scale markets. Sovereign digital wallet.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <button class="px-8 py-3 bg-gradient-to-r from-cyan-500 to-purple-600 rounded-full font-bold hover:scale-105 transition">Launch Cloud</button>
+                <button class="px-8 py-3 glass rounded-full font-bold border-cyan-500/40 hover:bg-cyan-500/10 transition">Connect Wallet</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platforms -->
+    <section class="max-w-7xl mx-auto px-6 py-8">
+        <h3 class="text-center text-2xl font-orbitron mb-6 text-cyan-300">Available Across All Realms</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+            <div class="glass p-4 rounded-2xl"><i class="fa-brands fa-google-play text-3xl text-green-400 mb-2"></i><p>Google Play</p></div>
+            <div class="glass p-4 rounded-2xl"><i class="fa-brands fa-apple text-3xl text-slate-300 mb-2"></i><p>Apple Store</p></div>
+            <div class="glass p-4 rounded-2xl"><i class="fa-brands fa-playstation text-3xl text-blue-400 mb-2"></i><p>PlayStation</p></div>
+            <div class="glass p-4 rounded-2xl"><i class="fa-solid fa-tv text-3xl text-purple-400 mb-2"></i><p>Roku</p></div>
+        </div>
+    </section>
+
+    <!-- Core Modules -->
+    <section class="max-w-7xl mx-auto px-6 py-12">
+        <div class="grid md:grid-cols-3 gap-6">
+            <!-- Biometric / MindSpark -->
+            <div class="glass p-6 rounded-3xl border-purple-500/30 hover:border-purple-400 transition">
+                <div class="flex items-center gap-3 mb-4">
+                    <i class="fa-solid fa-brain text-3xl text-purple-400"></i>
+                    <h3 class="text-xl font-orbitron">MindSpark Engine</h3>
+                </div>
+                <p class="text-sm text-slate-300 mb-4">Biometric input (sleep, stress, focus, hydration) flows into structured creative blueprints. Ideas ranked by market disruption and user creation potential.</p>
+                <div class="space-y-2 text-xs">
+                    <div class="flex justify-between"><span>Focus</span><span class="text-cyan-300">87%</span></div>
+                    <div class="w-full bg-slate-800 rounded-full h-1.5"><div class="bg-cyan-400 h-1.5 rounded-full" style="width:87%"></div></div>
+                </div>
+            </div>
+
+            <!-- MarketBeat / Portfolio -->
+            <div class="glass p-6 rounded-3xl border-cyan-500/30 hover:border-cyan-400 transition">
+                <div class="flex items-center gap-3 mb-4">
+                    <i class="fa-solid fa-chart-line text-3xl text-cyan-400"></i>
+                    <h3 class="text-xl font-orbitron">MarketBeat Intelligence</h3>
+                </div>
+                <p class="text-sm text-slate-300 mb-4">Galactic Marketplace + Asset Portfolio. Real-time cosmic assets, portfolio growth, and ambient market soundscapes.</p>
+                <div class="text-center py-2">
+                    <p class="text-2xl font-bold text-emerald-400">1.2M CRN</p>
+                    <p class="text-xs text-emerald-300">+15.8%</p>
+                </div>
+            </div>
+
+            <!-- Wallet / Node -->
+            <div class="glass p-6 rounded-3xl border-pink-500/30 hover:border-pink-400 transition">
+                <div class="flex items-center gap-3 mb-4">
+                    <i class="fa-solid fa-wallet text-3xl text-pink-400"></i>
+                    <h3 class="text-xl font-orbitron">Sovereign Wallet & Node</h3>
+                </div>
+                <p class="text-sm text-slate-300 mb-4">Send & receive crypto on the Internet Computer. Digital wallet + node deployment. Safe mode, massive-scale inquiries, and banking institution blueprints.</p>
+                <button class="w-full mt-2 py-2 bg-pink-500/20 border border-pink-500/40 rounded-xl text-sm hover:bg-pink-500/30">Open Digital Wallet</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Blueprint -->
+    <section class="max-w-7xl mx-auto px-6 py-8">
+        <div class="glass p-8 rounded-3xl text-center">
+            <h3 class="text-2xl font-orbitron mb-2 text-amber-300">YouTube & Pandora Blueprint Patterns</h3>
+            <p class="text-slate-300 mb-4">Spatial music streaming + video ambient layers integrated into the Cosmic Ambience module. Theme changeable across all platforms.</p>
+            <div class="flex justify-center gap-4 text-4xl text-slate-500">
+                <i class="fa-brands fa-youtube hover:text-red-500 transition"></i>
+                <i class="fa-solid fa-music hover:text-pink-400 transition"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-cyan-500/10 py-8 text-center text-xs text-slate-500">
+        <p class="mb-2 font-orbitron text-cyan-400">𝒪𝒸𝓉𝒶𝓋𝒾𝑜𝓊𝓈 𝐵𝓁𝒶𝒸𝓀𝓂𝑜𝓃 — Independent Owner</p>
+        <p>© All Rights Reserved. Powered by OBSOFTWARE™</p>
+        <p class="mt-2 italic">Faith in Jesus Christ. Quantum-level responsibility. Higher intelligence.</p>
+        <p class="mt-4 text-[10px]">INTE UNIVERSAL CLOUD — MindSpark + MarketBeat Unified Prototype</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const toast = document.createElement('div');
+                toast.className = 'fixed bottom-6 right-6 glass px-6 py-3 rounded-2xl text-sm z-50 border-cyan-400/40';
+                toast.innerHTML = '<i class="fa-solid fa-check text-cyan-400 mr-2"></i> INTE UNIVERSAL CLOUD — Protocol initiated — Safe mode active';
+                document.body.appendChild(toast);
+                setTimeout(() => toast.remove(), 2500);
+            });
+        });
+    </script>
+</body>
+</html>
